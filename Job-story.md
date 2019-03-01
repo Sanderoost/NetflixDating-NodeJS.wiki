@@ -1,9 +1,13 @@
+Job story's
+1. Wanneer ik gematched ben met iemand, wil ik diegene een bericht kunnen sturen.
+2. Wanneer ik opzoek ben naar een partner, Wil ik kunnen aangeven naar wat voor partner ik opzoek ben.
+3. Wanneer ik een profiel aanmaak, wil ik aangeven wat mijn interesses zijn.
+4. Wanneer ik een leuke foto heb, wil ik deze kunnen uploaden.
 
-Wanneer ik gematched ben met iemand, wil ik diegene een bericht kunnen sturen.
 
-Als de gebruiker een succesvolle match heeft dan is het logisch dat hij/zij een bericht wilt sturen naar diegene.
-Om deze functie in elkaar te zetten ga ik onderzoek doen naar bestaande dating/messenger apps.
 
+
+Onderzoek nog even negeren want dit is voor de chat functie.
 # Onderzoek
 
 ### 1. Tinder
