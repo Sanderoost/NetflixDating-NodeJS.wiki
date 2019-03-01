@@ -26,6 +26,7 @@ Gebruikers leeftijd: 18+
 
 Pluspunten:
 + Eerst elkaar tegen komen 
+
 Minpunten:
 - Onpersoonlijk
 - Veel premium functies
