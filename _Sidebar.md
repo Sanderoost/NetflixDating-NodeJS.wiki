@@ -1,2 +1,1 @@
 Introductie
-Config
