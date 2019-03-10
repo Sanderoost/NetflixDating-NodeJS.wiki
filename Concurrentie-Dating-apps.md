@@ -37,6 +37,8 @@ Minpunten:
 - Onpersoonlijk
 - Veel premium functies
 
+![Happn](https://img.static-rmg.be/a/view/q75/w/h/2099239/missed-connections-app-happn-1407442251-jpg.jpg)
+
 ### 3. Lexa
 Lexa is een wat professionelere dating site en trekt daarom ook een andere doelgroep.
 Lexa ziet zichzelf als een datingsite voor hoger opgeleiden, de gebruikers die op lexa zitten zij wel echt op zoek naar een serieuze relatie.
@@ -52,6 +54,8 @@ Minpunten:
 - Betaald
 - Specifiek zoeken zorgt voor minder keuze
 
+![Lexa](http://www.moronzo.com/wp-content/uploads/NL/Lexa_zoekresultaten.jpg)
+
 ### 4. The inner circle
 The inner circle is wil meer laten zien dan alleen foto's aan de gebruiker. Daarom stellen the inner circle vragen aan de gebruiker en geven zij de mogelijkheid om een uitgebreider profiel te maken.
 
@@ -62,7 +66,7 @@ Pluspunten:
 + Uitgebreide profielen 
 
 Minpunten:
-- 
+- Minder resultaten door uitgebreide profielen
 
 ![The inner circle](https://i2.wp.com/www.dating-apps.com/wp-content/uploads/2017/05/The-Inner-Circle-Dating-App-Review.jpg?fit=790%2C400&ssl=1)
  
