@@ -18,6 +18,13 @@ Minpunten:
 - Kan niet aangeven waar je naar zoekt.
 - Geld betalen om hoger in de rangen te komen.
 
+![Tinder screenshot](https://sm.pcmag.com/t/pcmag_nl/blogroll/t/tinder-wil/tinder-will-now-tell-you-more-about-potential-hook_66r6.640.jpg)
+
+Style
+Tinder heeft een vrolijke style en maakt gebruik van een aantal vaste kleuren en die laten ze hier en daar wat overlopen naar elkaar.
+
+![Colors](https://www.schemecolor.com/wp-content/themes/colorsite/include/cc3.php?color0=fd297b&color1=ff5864&color2=ff655b&pn=Tinder%20App%20Icon%202017)
+
 ### 2. Happn
 Happn laat alleen gebruikers aan elkaar zien als zij bij elkaar in de buurt geweest.
 Daarbij maakt Happn gebruik van een locatie tracker en houdt hij ten alle tijden bij waar de gebruiker zich bevind.
@@ -46,5 +53,17 @@ Minpunten:
 - Betaald
 - Specifiek zoeken zorgt voor minder keuze
 
+### 4. The inner circle
+The inner circle is wil meer laten zien dan alleen foto's aan de gebruiker. Daarom stellen the inner circle vragen aan de gebruiker en geven zij de mogelijkheid om een uitgebreider profiel te maken.
 
+Gebruikers leeftijd: 18+
+
+Pluspunten:
++ Serieuze gebruikers
++ Uitgebreide profielen 
+
+Minpunten:
+- 
+
+![The inner circle](https://i2.wp.com/www.dating-apps.com/wp-content/uploads/2017/05/The-Inner-Circle-Dating-App-Review.jpg?fit=790%2C400&ssl=1)
  
