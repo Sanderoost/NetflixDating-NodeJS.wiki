@@ -1,5 +1,5 @@
-Text editor: Sublime text 3
-Server engine: Express js
-Sublime Theme: 
-View engine: Pug
-Linting tool: 
+* Text editor: Sublime text 3
+* Server engine: Express js
+* Sublime Theme: 
+* View engine: Pug
+* Linting tool: 
