@@ -20,7 +20,6 @@ Minpunten:
 
 ![Tinder screenshot](https://sm.pcmag.com/t/pcmag_nl/blogroll/t/tinder-wil/tinder-will-now-tell-you-more-about-potential-hook_66r6.640.jpg)
 
-Style
 Tinder heeft een vrolijke style en maakt gebruik van een aantal vaste kleuren en die laten ze hier en daar wat overlopen naar elkaar.
 
 ![Colors](https://www.schemecolor.com/wp-content/themes/colorsite/include/cc3.php?color0=fd297b&color1=ff5864&color2=ff655b&pn=Tinder%20App%20Icon%202017)
