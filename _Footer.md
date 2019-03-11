@@ -1,0 +1,1 @@
+Part of the Blok 3 tech project on Hoge school van Amsterdam
