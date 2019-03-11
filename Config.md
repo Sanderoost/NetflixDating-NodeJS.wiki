@@ -2,4 +2,4 @@
 * Server engine: Express js
 * Sublime Theme: 
 * View engine: Pug
-* Linting tool: 
+* Linting tools: JsHint
