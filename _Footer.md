@@ -1,1 +1,1 @@
-Blok 3 tech project on Hoge school van Amsterdam
+Blok 3 tech project for the study communication & multimedia design Hoge school van Amsterdam
