@@ -1,5 +1,8 @@
-Job story's
-1. Wanneer ik gematched ben met iemand, wil ik diegene een bericht kunnen sturen.
+In order to create a good function for the dating app i first need to have a good job story.
+A job story indicates on the user wishes to achieve when using your function.
+
+
+1. When i'm matched with someone, i want to be able to send that user a message to start a conversation.
 2. Wanneer ik opzoek ben naar een partner, Wil ik kunnen aangeven naar wat voor partner ik opzoek ben.
 3. Wanneer ik een profiel aanmaak, wil ik aangeven wat mijn interesses zijn.
 4. Wanneer ik een leuke foto heb, wil ik deze kunnen uploaden.
