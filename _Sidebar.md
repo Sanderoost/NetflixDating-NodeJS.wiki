@@ -1,4 +1,4 @@
-### Overzicht
+### Index
 1.  [Introduction](https://github.com/Sanderoost/blok-tech/wiki)
 2. Research<br>
       [2a. Dating apps](https://github.com/Sanderoost/blok-tech/wiki/Concurrentie-Dating-apps)<br>
