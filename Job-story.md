@@ -24,4 +24,7 @@ _When i want to share news with my matches, i want to be able to create a post s
 
 
 
+### Chosen Job story
+
+_When im creating a profile, i want to let people know what movies and tv shows i like so i can find someone with the same taste in movies and tv shows._
 
